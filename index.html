@@ -1,29 +1,523 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Collora</title><meta name="description" content="Collora: photo and video collage maker for iPhone and iPad.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collage Maker for iPhone: Photo &amp; Video Collages | Collora</title>
+<meta name="description" content="Make beautiful photo and video collages on your iPhone in seconds. 587 layouts, 140+ templates, text, stickers and music, in every Instagram size.">
+<link rel="canonical" href="https://collora.app/">
+<meta name="apple-itunes-app" content="app-id=6841653332">
+<meta name="theme-color" content="#EEF0F4">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collora">
+<meta property="og:title" content="Collora: Beautiful photo collages, made in seconds">
+<meta property="og:description" content="587 layouts, 140+ templates and video collages with music. The collage maker for iPhone and iPad.">
+<meta property="og:url" content="https://collora.app/">
+<meta property="og:image" content="https://collora.app/assets/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Collage Maker - Collora",
+      "alternateName": "Collora",
+      "operatingSystem": "iOS",
+      "applicationCategory": "PhotographyApplication",
+      "description": "Photo and video collage maker for iPhone and iPad with 587 layouts, 140+ templates, text, stickers and music.",
+      "url": "https://collora.app/",
+      "image": "https://collora.app/assets/icon-512.png",
+      "installUrl": "https://apps.apple.com/app/id6841653332",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Collora free?", "acceptedAnswer": { "@type": "Answer", "text": "Collora is free to download. Saving and sharing collages needs Collora Pro: weekly, yearly, or a one-time lifetime purchase." } },
+        { "@type": "Question", "name": "Can I make a video collage with music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mix photos and video clips in one collage, add a song from your Files, trim your clips and choose the length, then save it as a video." } },
+        { "@type": "Question", "name": "How many photos can I put in one collage?", "acceptedAnswer": { "@type": "Answer", "text": "Up to 9 photos or video clips per collage. Collora arranges them for you, and you can switch layouts at any time." } },
+        { "@type": "Question", "name": "Which sizes can I make for Instagram?", "acceptedAnswer": { "@type": "Answer", "text": "Square, 4:5 portrait, 9:16 for Stories and Reels, 3:4 and 16:9. Collora can also split a wide collage into a seamless Instagram carousel, and share straight to Instagram Stories." } },
+        { "@type": "Question", "name": "Does Collora work on iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Collora works on iPhone and iPad." } },
+        { "@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. The photos and videos you use, and the collages you make, stay on your device. Collora has no accounts, no ads and no tracking." } }
+      ]
+    }
+  ]
+}
+</script>
 <style>
-:root{--bg:#FAF8F5;--card:#FFFFFF;--text:#1C1B1A;--muted:#6B6760;--accent:#F0603A;--line:#ECE7E0}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1C1C1E;--text:#F2F0ED;--muted:#A19C95;--line:#2C2C2E}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
-header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
-.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#FF8A5B,#E5484D);display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px}
-header a{color:var(--text);text-decoration:none;font-weight:700;font-size:20px}
-nav{margin-left:auto;display:flex;gap:16px;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--accent)}
-h1{font-size:34px;line-height:1.15;margin:0 0 6px}h2{font-size:20px;margin:32px 0 6px}
-p,li{color:var(--text)}.muted{color:var(--muted)}a{color:var(--accent)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:18px 0}
-.button{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px}
-footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0}
-</style></head>
-<body><main>
-<header><div class="logo">C</div><a href="">Collora</a>
-<nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav></header>
-<h1>Collora</h1><p class="muted">Turn your photos and videos into beautiful collages, on iPhone and iPad.</p>
-<div class="card"><p style="margin-top:0">Pick your photos, choose a layout or one of over 100 templates, add text and stickers, and share it as a photo or video. No account, no ads, and your photos never leave your device.</p>
-<a class="button" href="support/">Get support</a></div>
-<p><a href="privacy/">Privacy Policy</a> · <a href="support/">Support</a></p>
+:root{--ink:#14151C;--body:#4A4D5A;--soft:#5B5F6E;--bg:#EEF0F4;--line:#D9DBE3;--accent:#4F46E5;--accent-ink:#4338CA;--accent-tint:#EEF0FF;--accent-mid:#C9CCFB;--dark:#14151C;--pad:20px;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--accent-ink)}a:hover{color:#312E81}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:10px}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:#fff;color:var(--ink);padding:10px 16px;border-radius:12px;font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{letter-spacing:-0.035em;font-weight:800;margin:0;text-wrap:balance}
+h2{font-size:32px;line-height:1.06}
+.kicker{display:block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:10px}
+.lead{margin:12px 0 0;font-size:16px;color:var(--body);text-wrap:pretty}
+.center-m{text-align:center}
+.cv{width:100%;height:100%;object-fit:cover}
+.glass{background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(26px) saturate(1.6);backdrop-filter:blur(26px) saturate(1.6);border:1px solid rgba(255,255,255,.85);box-shadow:0 16px 48px rgba(20,22,40,.16),inset 0 1px 0 rgba(255,255,255,.9)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.95)}}
 
-<footer>© 2026 Collora · <a href="privacy/">Privacy Policy</a> · <a href="support/">Support</a></footer>
-</main></body></html>
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 20px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap;transition:background-color .2s,transform .2s var(--ease),box-shadow .2s}
+.btn:active{transform:scale(.98)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.28)}.btn-accent:hover{background:#4338CA;color:#fff}
+.btn-dark{background:var(--dark);color:#fff;box-shadow:0 10px 24px rgba(20,21,28,.22)}.btn-dark:hover{background:#2A2C38;color:#fff}
+.btn-lg{min-height:56px;padding:0 26px;border-radius:16px;font-size:16px}
+.btn-ghost{background:rgba(255,255,255,.75);border:1px solid var(--line);color:var(--ink)}.btn-ghost:hover{color:var(--ink);background:#fff}
+
+/* ---------- Header ---------- */
+.top{position:absolute;top:14px;left:14px;right:14px;z-index:40;border-radius:28px}
+.top-bar{height:56px;display:flex;align-items:center;gap:10px;padding:0 6px 0 10px}
+.brand{display:flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:800;font-size:17px;letter-spacing:-0.02em}
+.brand:hover{color:var(--ink)}
+.brand img{width:32px;height:32px;border-radius:9px}
+.top-bar nav,.top .btn-get{display:none}
+.menu-btn{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,21,28,.06);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.menu-btn .x,.top.open .menu-btn .bars{display:none}
+.top.open .menu-btn .x{display:block}
+.menu{display:none;padding:2px 10px 14px}
+.menu a{display:flex;align-items:center;min-height:48px;padding:0 10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;border-radius:12px}
+.menu a:hover{background:rgba(20,21,28,.05)}
+.menu .btn{margin-top:8px;width:100%;color:#fff;justify-content:center}
+.top.open .menu{display:block}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;height:740px;overflow:hidden}
+.wall{position:absolute;inset:-10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:6px;background:#fff}
+.wall .tall{grid-row:span 2}
+.wall .t,.wall .d{display:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(238,240,244,0),rgba(238,240,244,.55));pointer-events:none}
+.hero-card{position:absolute;z-index:2;left:14px;right:14px;bottom:20px;border-radius:32px;padding:24px 22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.pill{font-size:12px;font-weight:700;color:var(--accent-ink);background:var(--accent-tint);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:38px;line-height:1.02;letter-spacing:-0.045em}
+.hero p{margin:0;font-size:16px;color:var(--body);text-wrap:pretty}
+.cta{display:flex;flex-direction:column;gap:10px;width:100%}
+.cta .btn-ghost{display:none}
+.fine{font-size:12px;color:var(--soft)}
+
+/* ---------- Stats ---------- */
+.stats{margin:16px 14px 0;background:#fff;border-radius:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:16px 0;list-style:none}
+.stats li{text-align:center;padding:0 4px}
+.stats li+li{border-left:1px solid rgba(20,21,28,.08)}
+.stats b{display:block;font-size:22px;font-weight:800;letter-spacing:-0.03em;line-height:1.2}
+.stats span{font-size:12px;color:var(--body)}
+
+section{scroll-margin-top:20px}
+
+/* ---------- How it works ---------- */
+.how{padding-top:72px}
+.steps{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);padding:28px var(--pad) 18px;margin:0;list-style:none;scrollbar-width:none;counter-reset:step}
+.steps::-webkit-scrollbar{display:none}
+.steps li{flex:0 0 72%;max-width:270px;scroll-snap-align:start;display:flex;flex-direction:column;gap:16px;counter-increment:step}
+.shot{border-radius:26px;overflow:hidden;aspect-ratio:400/866;background:#fff;box-shadow:0 22px 44px rgba(20,22,40,.16),0 2px 6px rgba(20,22,40,.06)}
+.step-h{display:flex;gap:12px;align-items:flex-start}
+.step-h::before{content:counter(step);flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;margin-top:1px}
+.steps h3{font-size:18px;line-height:1.25}
+.steps p{margin:3px 0 0;font-size:15px;color:var(--body)}
+.dots{display:flex;justify-content:center;gap:6px}
+.dots i{width:6px;height:6px;border-radius:3px;background:#C3C6D1;transition:width .25s var(--ease),background-color .25s}
+.dots i.on{width:20px;background:var(--accent)}
+
+/* ---------- Features ---------- */
+.features{padding-top:72px}
+.layouts{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.lg{width:44px;height:44px;padding:4px;border-radius:11px;background:#fff;display:grid;gap:3px;box-shadow:0 2px 8px rgba(20,22,40,.06)}
+.lg i{background:var(--accent-mid);border-radius:3px}
+.lg i.a{background:var(--accent)}
+.cards{display:grid;gap:10px;margin-top:24px}
+.card{background:#fff;border-radius:20px;padding:16px 18px;display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start}
+.ic{width:44px;height:44px;border-radius:13px;background:var(--accent-tint);display:grid;place-items:center;color:var(--accent-ink);grid-row:span 2}
+.card h3{font-size:17px;line-height:1.3;margin-top:1px}
+.card p{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--body)}
+
+/* ---------- Templates ---------- */
+.templates{margin-top:80px;background:var(--dark);color:#fff;padding:56px 0 52px}
+.templates .lead{color:#A9ACBA}
+.templates .kicker{color:#A5A8FF}
+.cats{margin:14px 0 0;font-size:14px;color:#C9CBD6;line-height:1.7}
+.cats span{color:#6E7183}
+.tpl-nav{display:none}
+.tpl-row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);padding:26px var(--pad) 4px;margin:0;list-style:none;scrollbar-width:none}
+.tpl-row::-webkit-scrollbar{display:none}
+.tpl-row li{flex:0 0 150px;scroll-snap-align:start}
+.tpl-row img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#22242E}
+.tpl-row span{display:block;margin-top:10px;font-size:13px;font-weight:600;color:#C9CBD6}
+.more{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#fff;font-weight:700;font-size:15px}
+.more:hover{color:#fff;opacity:.85}
+.templates .foot-link{padding:14px var(--pad) 0;text-align:center}
+
+/* ---------- FAQ ---------- */
+.faq{padding-top:72px}
+.faq .sub{margin:10px 0 0;font-size:15px;color:var(--body)}
+.qa{margin-top:22px}
+details{background:#fff;border-radius:18px;margin-bottom:10px;transition:box-shadow .2s}
+details[open]{box-shadow:0 8px 24px rgba(20,22,40,.07)}
+summary{cursor:pointer;font-weight:700;font-size:16px;line-height:1.35;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;min-height:60px;border-radius:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:0 0 28px;height:28px;border-radius:50%;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2314151C' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .25s var(--ease)}
+details[open] summary::after{transform:rotate(180deg)}
+details p{margin:0;padding:0 20px 20px;font-size:15px;line-height:1.6;color:var(--body)}
+
+/* ---------- Final CTA ---------- */
+.final{margin:64px 14px 0;position:relative;min-height:440px;border-radius:32px;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+.strip{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:#fff}
+.strip .d{display:none}
+.final .glass{position:relative;width:100%;border-radius:26px;padding:26px 22px 22px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.final .glass>img{width:60px;height:60px;border-radius:15px;box-shadow:0 8px 20px rgba(20,22,40,.18)}
+.final h2{font-size:28px}
+.final .btn{width:100%}
+
+/* ---------- Footer ---------- */
+footer{padding:52px 0 130px}
+.foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
+.foot .about{grid-column:span 2}
+.foot .about p{margin:10px 0 0;font-size:15px;color:var(--soft);max-width:320px}
+.foot nav h2{font-size:14px;letter-spacing:0;margin-bottom:4px}
+.foot nav a{display:flex;align-items:center;min-height:40px;color:var(--soft);text-decoration:none;font-size:15px}
+.foot nav a:hover{color:var(--ink)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--soft)}
+
+/* ---------- Sticky bar (phones) ---------- */
+.bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:12px;border-radius:22px;padding:8px 8px 8px 10px;transition:transform .35s var(--ease),opacity .35s}
+.js .bar{transform:translateY(140%);opacity:0}
+.js .bar.show{transform:none;opacity:1}
+.bar img{width:42px;height:42px;border-radius:11px}
+.bar .t{flex:1;line-height:1.25;min-width:0}
+.bar .t b{display:block;font-size:14px}
+.bar .t span{font-size:12px;color:var(--body)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* ================= Tablet ================= */
+@media (min-width:760px){
+  :root{--pad:40px}
+  h2{font-size:44px}
+  .lead{font-size:18px}
+  section{scroll-margin-top:100px}
+  .top{position:fixed;left:50%;right:auto;transform:translateX(-50%);width:min(1000px,calc(100% - 48px));top:16px;border-radius:999px}
+  .top-bar{height:64px;gap:28px;padding:0 10px 0 18px}
+  .top-bar nav{display:flex;gap:26px;margin:0 auto;font-size:15px;font-weight:600}
+  .top-bar nav a{color:var(--ink);text-decoration:none;padding:10px 2px;border-radius:8px}
+  .top-bar nav a:hover{color:var(--accent-ink)}
+  .top .btn-get{display:inline-flex;border-radius:999px;min-height:46px}
+  .menu-btn,.top.open .menu{display:none}
+  .hero{height:860px}
+  .hero::after{display:none}
+  .wall{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;inset:-20px}
+  .wall .t{display:block}
+  .hero-card{left:50%;right:auto;top:150px;bottom:auto;transform:translateX(-50%);width:min(820px,calc(100% - 64px));border-radius:44px;padding:48px 56px 40px;gap:22px}
+  .pill{font-size:14px;padding:7px 14px}
+  .hero h1{font-size:60px;line-height:1}
+  .hero p{font-size:19px;max-width:600px}
+  .cta{flex-direction:row;justify-content:center;width:auto}
+  .cta .btn-ghost{display:inline-flex}
+  .fine{font-size:14px}
+  .stats{margin:-72px auto 0;position:relative;z-index:3;width:min(1100px,calc(100% - 64px));padding:28px 0;border-radius:28px}
+  .stats b{font-size:38px}
+  .stats span{font-size:15px}
+  .how{padding-top:120px}
+  .steps{overflow:visible;justify-content:center;gap:32px;padding:52px var(--pad) 0;max-width:1200px;margin:0 auto}
+  .steps li{flex:1 1 0;max-width:300px}
+  .shot{border-radius:30px}
+  .steps h3{font-size:20px}
+  .steps p{font-size:16px}
+  .dots{display:none}
+  .features{padding-top:120px}
+  .layouts{gap:10px;margin-top:28px}
+  .lg{width:52px;height:52px;border-radius:13px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+  .card{display:flex;flex-direction:column;gap:8px;border-radius:26px;padding:26px}
+  .ic{width:48px;height:48px;border-radius:14px;margin-bottom:6px}
+  .card h3{font-size:20px}
+  .card p{font-size:15px;line-height:1.55}
+  .templates{margin-top:120px;padding:96px 0 88px}
+  .tpl-head{display:flex;align-items:flex-end;gap:24px}
+  .tpl-nav{display:flex;gap:10px;margin-left:auto;flex:none}
+  .tpl-nav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background-color .2s,opacity .2s}
+  .tpl-nav button:hover:not(:disabled){background:rgba(255,255,255,.16)}
+  .tpl-nav button:disabled{opacity:.35;cursor:default}
+  .tpl-row{gap:20px;padding-top:40px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--pad),#000 calc(100% - var(--pad)),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 var(--pad),#000 calc(100% - var(--pad)),transparent)}
+  .tpl-row li{flex-basis:200px}
+  .tpl-row img{border-radius:20px}
+  .tpl-row span{font-size:14px}
+  .templates .foot-link{padding-top:28px}
+  .faq{padding-top:120px}
+  .qa{margin-top:36px}
+  summary{font-size:17px;padding:22px 26px}
+  details p{font-size:16px;padding:0 26px 24px}
+  .final{margin:120px auto 0;width:min(1200px,calc(100% - 80px));min-height:500px;border-radius:44px;align-items:center;justify-content:center;padding:40px}
+  .strip{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .strip .d{display:block}
+  .final .glass{width:min(620px,100%);border-radius:36px;padding:44px 48px 36px;gap:18px}
+  .final .glass>img{width:72px;height:72px;border-radius:18px}
+  .final h2{font-size:46px;line-height:1.02}
+  .final .btn{width:auto}
+  footer{padding:88px 0 48px}
+  .foot{grid-template-columns:repeat(12,minmax(0,1fr));gap:32px 24px}
+  .foot .about{grid-column:span 6}
+  .foot nav{grid-column:span 3}
+  .bar{display:none}
+}
+
+/* ================= Desktop ================= */
+@media (min-width:1100px){
+  :root{--pad:max(64px,calc((100vw - 1200px) / 2))}
+  .wrap{padding:0 64px;max-width:1328px}
+  h2{font-size:52px}
+  .center-m{text-align:left}
+  .how .center-m{text-align:center}
+  .hero{height:900px}
+  .wall{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .wall .d{display:block}
+  .hero-card{top:170px}
+  .hero h1{font-size:72px}
+  .split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
+  .split>.side{grid-column:span 4;position:sticky;top:120px}
+  .split>.main{grid-column:6/span 7}
+  .split .cards,.split .qa{margin-top:0}
+  .layouts{justify-content:flex-start}
+  .tpl-row li{flex-basis:220px}
+  .templates .foot-link{text-align:left;padding-left:var(--pad)}
+  .foot .about{grid-column:span 4}
+  .foot nav{grid-column:span 2}
+  .foot nav.wide{grid-column:span 3}
+}
+@media (min-width:760px) and (max-width:1099px){
+  .wall .d{display:none}
+  .tpl-head .side{text-align:left}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top glass" id="top">
+<div class="top-bar">
+<a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="32" height="32">Collora</a>
+<nav aria-label="Main">
+<a href="#how">How it works</a>
+<a href="#features">Features</a>
+<a href="#templates">Templates</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a class="btn btn-accent btn-get" href="https://apps.apple.com/app/id6841653332">Get the app</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+<svg class="bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+<svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
+<nav class="menu" id="menu" aria-label="Menu">
+<a href="#how">How it works</a>
+<a href="#features">Features</a>
+<a href="#templates">Templates</a>
+<a href="#faq">FAQ</a>
+<a class="btn btn-accent btn-lg" href="https://apps.apple.com/app/id6841653332">Download on the App Store</a>
+</nav>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div class="wall" aria-hidden="true">
+<img class="cv" src="assets/photo-aerial-beach.webp" alt="" width="640" height="1141" fetchpriority="high">
+<img class="cv tall" src="assets/photo-peonies-window.webp" alt="" width="640" height="961" fetchpriority="high">
+<img class="cv" src="assets/photo-cafe-croissants.webp" alt="" width="640" height="961">
+<img class="cv tall" src="assets/photo-corgi.webp" alt="" width="640" height="961">
+<img class="cv d" src="assets/photo-golden-hills.webp" alt="" width="640" height="961">
+<img class="cv tall" src="assets/photo-strawberries.webp" alt="" width="640" height="809">
+<img class="cv tall t" src="assets/photo-golden-river.webp" alt="" width="640" height="961">
+<img class="cv" src="assets/photo-cafe-latte.webp" alt="" width="640" height="853">
+<img class="cv" src="assets/photo-pastel-sea.webp" alt="" width="640" height="961">
+<img class="cv d" src="assets/photo-cat-sleeping.webp" alt="" width="640" height="853">
+<img class="cv" src="assets/photo-dog-flower.webp" alt="" width="640" height="1027">
+<img class="cv d" src="assets/photo-autumn-street.webp" alt="" width="640" height="966">
+</div>
+<div class="hero-card glass">
+<span class="pill">Collage maker for iPhone &amp; iPad</span>
+<h1 id="hero-title">Beautiful photo collages, made in seconds</h1>
+<p>Pick up to 9 photos or clips. Collora lays them out, you add text, stickers and music, then share it anywhere.</p>
+<div class="cta">
+<a class="btn btn-dark btn-lg" href="https://apps.apple.com/app/id6841653332">Download on the App Store
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn btn-ghost btn-lg" href="#templates">See templates</a>
+</div>
+<span class="fine">Free download · In-app purchases</span>
+</div>
+</section>
+
+<ul class="stats glass" aria-label="Collora in numbers">
+<li><b>587</b><span>layouts</span></li>
+<li><b>140+</b><span>templates</span></li>
+<li><b>70+</b><span>fonts</span></li>
+<li><b>700+</b><span>stickers</span></li>
+</ul>
+
+<section class="how" id="how" aria-labelledby="how-title">
+<div class="wrap center-m"><span class="kicker">How it works</span><h2 id="how-title">How to make a collage on iPhone</h2></div>
+<ol class="steps" id="steps">
+<li><div class="shot"><img class="cv" src="assets/screen-02.webp" alt="Choosing a layout for four photos in Collora" width="400" height="866" loading="lazy"></div><div class="step-h"><div><h3>Pick up to 9 photos</h3><p>Collora lays them out instantly. Swap layouts with one tap.</p></div></div></li>
+<li><div class="shot"><img class="cv" src="assets/screen-06.webp" alt="Adding text in a script font to a collage" width="400" height="866" loading="lazy"></div><div class="step-h"><div><h3>Make it yours</h3><p>Add text, stickers and film looks. Drag lines to resize.</p></div></div></li>
+<li><div class="shot"><img class="cv" src="assets/screen-05.webp" alt="Editing a video collage with music" width="400" height="866" loading="lazy"></div><div class="step-h"><div><h3>Save and share</h3><p>As a photo, or a video with music, in any Instagram size.</p></div></div></li>
+</ol>
+<div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+</section>
+
+<section class="features" id="features" aria-labelledby="features-title">
+<div class="wrap split">
+<div class="side center-m">
+<span class="kicker">Features</span>
+<h2 id="features-title">Everything you need, nothing you don’t</h2>
+<p class="lead">No account, no ads, no tracking. Your collages stay on your iPhone.</p>
+<div class="layouts" aria-hidden="true">
+<span class="lg" style="grid-template-columns:1fr 1fr"><i class="a"></i><i></i></span>
+<span class="lg" style="grid-template-columns:3fr 2fr;grid-template-rows:1fr 1fr"><i class="a" style="grid-row:span 2"></i><i></i><i></i></span>
+<span class="lg" style="grid-template-rows:1fr 1fr 1fr"><i></i><i class="a"></i><i></i></span>
+<span class="lg" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr"><i></i><i></i><i class="a"></i><i></i></span>
+<span class="lg" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:3fr 2fr"><i class="a" style="grid-column:span 3"></i><i></i><i></i><i></i></span>
+<span class="lg" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)"><i></i><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i></i><i></i></span>
+</div>
+</div>
+<div class="main cards">
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h9"/></svg></span><h3>587 layouts</h3><p>Grids, slanted lines, hearts, circles and diamonds.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 7h6M9 11h6"/></svg></span><h3>140+ templates</h3><p>Birthdays, travel, love, pets, holidays and more.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Video collages with music</h3><p>Mix photos and clips, add a song, trim, save as video.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></span><h3>Text &amp; stickers</h3><p>70+ fonts, 700+ stickers, and cut-outs from your photos.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></span><h3>Film looks</h3><p>Golden, Soft, Cinema and 70s, plus filters.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><rect x="2" y="7" width="20" height="10" rx="2" opacity=".5"/></svg></span><h3>Every Instagram size</h3><p>Square, 4:5, Story 9:16, 3:4, 16:9 and carousels.</p></div>
+</div>
+</div>
+</section>
+
+<section class="templates" id="templates" aria-labelledby="templates-title">
+<div class="wrap tpl-head">
+<div class="side center-m">
+<span class="kicker">Templates</span>
+<h2 id="templates-title">Templates for every moment</h2>
+<p class="lead">Tap one, drop in your photos, done.</p>
+<p class="cats">New Year <span aria-hidden="true">·</span> Birthday <span aria-hidden="true">·</span> Travel <span aria-hidden="true">·</span> Love <span aria-hidden="true">·</span> Christmas <span aria-hidden="true">·</span> Pets <span aria-hidden="true">·</span> Wedding <span aria-hidden="true">·</span> Food <span aria-hidden="true">·</span> and more</p>
+</div>
+<div class="tpl-nav">
+<button type="button" data-dir="-1" aria-controls="tpl-row" aria-label="Previous templates"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button type="button" data-dir="1" aria-controls="tpl-row" aria-label="Next templates"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+<ul class="tpl-row" id="tpl-row" aria-label="Template examples">
+<li><img src="assets/template-desktop-recap.webp" alt="Desktop Recap, a year recap collage template" width="360" height="640" loading="lazy"><span>New Year</span></li>
+<li><img src="assets/template-party-bunting.webp" alt="Party Bunting, a birthday collage template" width="360" height="640" loading="lazy"><span>Birthday</span></li>
+<li><img src="assets/template-wander-notes.webp" alt="Wander Notes, a travel collage template" width="360" height="640" loading="lazy"><span>Travel</span></li>
+<li><img src="assets/template-love-column.webp" alt="Love Column, a love collage template" width="360" height="640" loading="lazy"><span>Love</span></li>
+<li><img src="assets/template-bauble-frames.webp" alt="Bauble Frames, a Christmas collage template" width="360" height="640" loading="lazy"><span>Christmas</span></li>
+<li><img src="assets/template-paw-love.webp" alt="Paw Love, a pet collage template" width="360" height="640" loading="lazy"><span>Pets</span></li>
+<li><img src="assets/template-our-vows.webp" alt="Our Vows, a wedding collage template" width="360" height="640" loading="lazy"><span>Wedding</span></li>
+<li><img src="assets/template-recipe-card.webp" alt="Recipe Card, a food collage template" width="360" height="640" loading="lazy"><span>Food</span></li>
+<li><img src="assets/template-velvet-scrapbook.webp" alt="Velvet Scrapbook, an aesthetic collage template" width="360" height="640" loading="lazy"><span>Aesthetic</span></li>
+<li><img src="assets/template-sea-notes.webp" alt="Sea Notes, a summer collage template" width="360" height="640" loading="lazy"><span>Summer</span></li>
+<li><img src="assets/template-captioned-dump.webp" alt="Captioned Dump, a photo dump collage template" width="360" height="640" loading="lazy"><span>Photo Dump</span></li>
+<li><img src="assets/template-photo-booth.webp" alt="Photo Booth, a friends collage template" width="360" height="640" loading="lazy"><span>Friends</span></li>
+</ul>
+<div class="foot-link"><a class="more" href="https://apps.apple.com/app/id6841653332">Get all 140+ templates in the app <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+<div class="wrap split">
+<div class="side center-m"><span class="kicker">FAQ</span><h2 id="faq-title">Questions</h2><p class="sub">Something else? Visit <a href="support/">Support</a>.</p></div>
+<div class="main qa">
+<details open><summary>Is Collora free?</summary><p>Collora is free to download. Saving and sharing collages needs Collora Pro: weekly, yearly, or a one-time lifetime purchase.</p></details>
+<details><summary>Can I make a video collage with music?</summary><p>Yes. Mix photos and video clips in one collage, add a song from your Files, trim your clips and choose the length, then save it as a video.</p></details>
+<details><summary>How many photos can I put in one collage?</summary><p>Up to 9 photos or video clips per collage. Collora arranges them for you, and you can switch layouts at any time.</p></details>
+<details><summary>Which sizes can I make for Instagram?</summary><p>Square, 4:5 portrait, 9:16 for Stories and Reels, 3:4 and 16:9. Collora can also split a wide collage into a seamless Instagram carousel, and share straight to Instagram Stories.</p></details>
+<details><summary>Does Collora work on iPad?</summary><p>Yes. Collora works on iPhone and iPad.</p></details>
+<details><summary>Are my photos uploaded anywhere?</summary><p>No. The photos and videos you use, and the collages you make, stay on your device. Collora has no accounts, no ads and no tracking. <a href="privacy/">Privacy policy</a></p></details>
+</div>
+</div>
+</section>
+
+<section class="final" aria-labelledby="final-title">
+<div class="strip" aria-hidden="true">
+<img class="cv" src="assets/photo-cat-sleeping.webp" alt="" width="640" height="853" loading="lazy">
+<img class="cv" src="assets/photo-peonies-window.webp" alt="" width="640" height="961" loading="lazy">
+<img class="cv" src="assets/photo-golden-river.webp" alt="" width="640" height="961" loading="lazy">
+<img class="cv d" src="assets/photo-dog-flower.webp" alt="" width="640" height="1027" loading="lazy">
+<img class="cv d" src="assets/photo-pastel-sea.webp" alt="" width="640" height="961" loading="lazy">
+</div>
+<div class="glass">
+<img src="assets/icon-192.png" alt="" width="72" height="72" loading="lazy">
+<h2 id="final-title">Your next collage is a tap away</h2>
+<a class="btn btn-accent btn-lg" href="https://apps.apple.com/app/id6841653332">Download on the App Store</a>
+<span class="fine">Free download · In-app purchases</span>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot">
+<div class="about"><a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="32" height="32">Collora</a><p>Photo and video collage maker for iPhone and iPad.</p></div>
+<nav class="wide" aria-labelledby="f1"><h2 id="f1">Collora</h2><a href="#how">How it works</a><a href="#features">Features</a><a href="#templates">Templates</a><a href="#faq">FAQ</a></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Help</h2><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="https://apps.apple.com/app/id6841653332">App Store</a></nav>
+<div class="copy">© 2026 Collora</div>
+</div>
+</footer>
+
+<div class="bar glass" id="bar">
+<img src="assets/icon-192.png" alt="" width="42" height="42">
+<div class="t"><b>Collora</b><span>Free · In-app purchases</span></div>
+<a class="btn btn-accent" href="https://apps.apple.com/app/id6841653332">Get</a>
+</div>
+
+<script>
+(function(){
+  var smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Phone menu
+  var top=document.getElementById('top'),btn=top.querySelector('.menu-btn');
+  function setMenu(open){top.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu');}
+  btn.addEventListener('click',function(){setMenu(!top.classList.contains('open'));});
+  top.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){setMenu(false);btn.focus();}});
+
+  // Sticky "Get" bar: only once the hero button is off screen, and not next to the final call to action
+  var bar=document.getElementById('bar'),heroCta=document.querySelector('.hero .cta'),fin=document.querySelector('.final');
+  function setBar(show){bar.classList.toggle('show',show);bar.inert=!show;}
+  if('IntersectionObserver' in window){
+    var seen={hero:true,fin:false};
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){seen[e.target===heroCta?'hero':'fin']=e.isIntersecting;});
+      setBar(!seen.hero&&!seen.fin);
+    }).observe(heroCta);
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){seen.fin=e.isIntersecting;});
+      setBar(!seen.hero&&!seen.fin);
+    }).observe(fin);
+    setBar(false);
+  } else { setBar(true); }
+
+  // Step dots (phones)
+  var steps=document.getElementById('steps'),dots=document.querySelectorAll('.dots i');
+  steps.addEventListener('scroll',function(){
+    var max=steps.scrollWidth-steps.clientWidth; if(max<=0)return;
+    var i=Math.round(steps.scrollLeft/max*(dots.length-1));
+    dots.forEach(function(d,k){d.classList.toggle('on',k===i);});
+  },{passive:true});
+
+  // Template arrows (tablet and desktop)
+  var row=document.getElementById('tpl-row'),navs=document.querySelectorAll('.tpl-nav button');
+  function upd(){var max=row.scrollWidth-row.clientWidth;navs[0].disabled=row.scrollLeft<=4;navs[1].disabled=row.scrollLeft>=max-4;}
+  navs.forEach(function(b){b.addEventListener('click',function(){row.scrollBy({left:+b.dataset.dir*row.clientWidth*0.75,behavior:smooth?'smooth':'auto'});});});
+  row.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+})();
+</script>
+</body>
+</html>
