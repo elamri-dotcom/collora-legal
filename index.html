@@ -42,8 +42,12 @@
       "mainEntity": [
         { "@type": "Question", "name": "Is Collora free?", "acceptedAnswer": { "@type": "Answer", "text": "Collora is free to download. Saving and sharing collages needs Collora Pro: weekly, yearly, or a one-time lifetime purchase." } },
         { "@type": "Question", "name": "Can I make a video collage with music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mix photos and video clips in one collage, add a song from your Files, trim your clips and choose the length, then save it as a video." } },
+        { "@type": "Question", "name": "How do I make a collage on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Open Collora, pick up to 9 photos and choose a layout. Add text, stickers or music, then save or share it. Our step-by-step guide walks through every tool." } },
+        { "@type": "Question", "name": "How do I put two videos side by side?", "acceptedAnswer": { "@type": "Answer", "text": "Start a collage with two clips and pick a two-photo layout. Both videos play at the same time, and you can add one song over them." } },
         { "@type": "Question", "name": "How many photos can I put in one collage?", "acceptedAnswer": { "@type": "Answer", "text": "Up to 9 photos or video clips per collage. Collora arranges them for you, and you can switch layouts at any time." } },
         { "@type": "Question", "name": "Which sizes can I make for Instagram?", "acceptedAnswer": { "@type": "Answer", "text": "Square, 4:5 portrait, 9:16 for Stories and Reels, 3:4 and 16:9. Collora can also split a wide collage into a seamless Instagram carousel, and share straight to Instagram Stories." } },
+        { "@type": "Question", "name": "Can I turn a photo into a sticker?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add a photo as a sticker and tap Cutout to remove its background. Then give it a border, a Polaroid frame, rounded corners or a circle shape." } },
+        { "@type": "Question", "name": "Where can I find collage ideas?", "acceptedAnswer": { "@type": "Answer", "text": "Browse the 140+ templates in the app, or read our 12 photo collage ideas for birthdays, travel, pets, weddings and more." } },
         { "@type": "Question", "name": "Does Collora work on iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Collora works on iPhone and iPad." } },
         { "@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. The photos and videos you use, and the collages you make, stay on your device. Collora has no accounts, no ads and no tracking." } }
       ]
@@ -158,7 +162,54 @@ section{scroll-margin-top:20px}
 .tpl-row span{display:block;margin-top:10px;font-size:13px;font-weight:600;color:#C9CBD6}
 .more{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#fff;font-weight:700;font-size:15px}
 .more:hover{color:#fff;opacity:.85}
-.templates .foot-link{padding:14px var(--pad) 0;text-align:center}
+.templates .foot-link{padding:14px var(--pad) 0;display:flex;flex-wrap:wrap;justify-content:center;column-gap:28px}
+.tpl-row a{display:block;color:inherit;text-decoration:none;border-radius:16px}
+.tpl-row a img{transition:transform .25s var(--ease)}
+.tpl-row a:hover img{transform:translateY(-3px)}
+.tpl-row a:hover span{color:#fff}
+
+/* ---------- Inline links ---------- */
+.text-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:800;font-size:15px;text-decoration:none;color:var(--accent-ink)}
+.text-link:hover{text-decoration:underline;text-underline-offset:3px}
+.text-link svg{flex:none}
+.how-link{text-align:center;margin-top:10px;padding:0 var(--pad)}
+.card .cl{grid-column:2;justify-self:start;display:inline-flex;align-items:center;min-height:36px;margin-top:4px;font-size:14px;font-weight:800;text-decoration:none}
+.card .cl:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- Video ---------- */
+.video{padding-top:72px}
+.vid{display:grid;gap:24px}
+.specs{margin:0;background:var(--dark);color:#fff;border-radius:28px;padding:6px 22px}
+.specs div{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:16px 0}
+.specs div+div{border-top:1px solid rgba(255,255,255,.1)}
+.specs dt{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#A5A8FF;padding-top:3px}
+.specs dd{margin:0;font-size:15px;line-height:1.55;color:#D5D7E0}
+.specs a{color:#fff;font-weight:700}
+.specs a:hover{color:#C9CCFB}
+
+/* ---------- Sizes ---------- */
+.sizes{padding-top:72px}
+.sz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.sz{display:flex;flex-direction:column;background:#fff;border-radius:22px;padding:16px;text-decoration:none;color:var(--ink);transition:transform .2s var(--ease),box-shadow .2s}
+.sz:hover{color:var(--ink);transform:translateY(-2px);box-shadow:0 14px 30px rgba(20,22,40,.1)}
+.sz-box{height:104px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.sz-box i{display:block;height:100%;border-radius:10px;background:linear-gradient(160deg,var(--accent-tint),var(--accent-mid));border:2px solid var(--accent)}
+.sz-box i.car{width:100%;height:58%;background:linear-gradient(90deg,transparent calc(33.33% - 1px),var(--accent) 0 calc(33.33% + 1px),transparent 0 calc(66.66% - 1px),var(--accent) 0 calc(66.66% + 1px),transparent 0),linear-gradient(160deg,var(--accent-tint),var(--accent-mid))}
+.sz b{font-size:16px;letter-spacing:-0.02em;line-height:1.25}
+.sz span{margin-top:3px;font-size:13px;color:var(--body)}
+.sz-more{margin:20px 0 0;font-size:15px;color:var(--body);text-wrap:pretty}
+
+/* ---------- Editing tools ---------- */
+.tools{padding-top:72px}
+.tools-in{display:grid;grid-template-areas:"head" "shots" "list" "link"}
+.tools-head{grid-area:head}
+.tools-shots{grid-area:shots;display:flex;justify-content:center;gap:14px;margin-top:28px}
+.tools-shots .shot{flex:0 1 46%;max-width:240px}
+.tools-shots .shot+.shot{margin-top:28px}
+.tool-list{grid-area:list;list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px}
+.tool-list li{background:#fff;border-radius:18px;padding:16px 18px;font-size:15px;line-height:1.5;color:var(--body)}
+.tool-list b{display:block;font-size:16px;color:var(--ink);letter-spacing:-0.01em;margin-bottom:2px}
+.tools-link{grid-area:link;margin-top:14px;text-align:center}
 
 /* ---------- Guides ---------- */
 .guides{padding-top:72px}
@@ -220,7 +271,7 @@ footer{padding:52px 0 130px}
   .top{position:fixed;left:50%;right:auto;transform:translateX(-50%);width:min(1000px,calc(100% - 48px));top:16px;border-radius:999px}
   .top-bar{height:64px;gap:28px;padding:0 10px 0 18px}
   .top-bar nav{display:flex;gap:26px;margin:0 auto;font-size:15px;font-weight:600}
-  .top-bar nav a{color:var(--ink);text-decoration:none;padding:10px 2px;border-radius:8px}
+  .top-bar nav a{color:var(--ink);text-decoration:none;padding:10px 2px;border-radius:8px;white-space:nowrap}
   .top-bar nav a:hover{color:var(--accent-ink)}
   .top .btn-get{display:inline-flex;border-radius:999px;min-height:46px}
   .menu-btn,.top.open .menu{display:none}
@@ -264,6 +315,23 @@ footer{padding:52px 0 130px}
   .tpl-row img{border-radius:20px}
   .tpl-row span{font-size:14px}
   .templates .foot-link{padding-top:28px}
+  .text-link{font-size:16px}
+  .how-link{margin-top:28px}
+  .video,.sizes,.tools{padding-top:120px}
+  .vid{gap:40px}
+  .specs{border-radius:32px;padding:10px 36px}
+  .specs div{grid-template-columns:120px 1fr;gap:24px;padding:22px 0}
+  .specs dd{font-size:16px}
+  .sz-grid{gap:16px;margin-top:40px}
+  .sz{border-radius:26px;padding:22px}
+  .sz-box{height:140px;margin-bottom:18px}
+  .sz b{font-size:18px}
+  .sz span{font-size:14px}
+  .sz-more{font-size:16px;margin-top:28px}
+  .tools-shots{gap:24px;margin-top:40px}
+  .tool-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+  .tool-list li{border-radius:22px;padding:22px 24px}
+  .tool-list b{font-size:18px;margin-bottom:4px}
   .guides{padding-top:120px}
   .g-grid{grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
   .g{grid-template-columns:110px 1fr;gap:20px;padding:14px 22px 14px 14px;border-radius:26px}
@@ -308,6 +376,14 @@ footer{padding:52px 0 130px}
   .tpl-row li{flex-basis:220px}
   .templates .foot-link{text-align:left;padding-left:var(--pad)}
   .g-grid{grid-template-columns:repeat(4,1fr)}
+  .sz-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .templates .foot-link{justify-content:flex-start}
+  .vid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+  .vid-copy{grid-column:span 5}
+  .specs{grid-column:7/span 6}
+  .tools-in{grid-template-columns:5fr 7fr;column-gap:72px;grid-template-areas:"shots head" "shots list" "shots link";align-items:start}
+  .tools-shots{margin-top:0;position:sticky;top:120px;justify-content:flex-start}
+  .tools-link{text-align:left}
   .g{grid-template-columns:1fr;padding:12px 12px 20px;gap:14px}
   .g img{width:100%;height:220px}
   .foot .about{grid-column:span 3}
@@ -317,6 +393,8 @@ footer{padding:52px 0 130px}
 @media (min-width:760px) and (max-width:1099px){
   .wall .d{display:none}
   .tpl-head .side{text-align:left}
+  .top-bar{gap:20px}
+  .top-bar nav{gap:18px;font-size:14px}
 }
 </style>
 </head>
@@ -393,6 +471,7 @@ footer{padding:52px 0 130px}
 <li><div class="shot"><img class="cv" src="assets/screen-05.webp" alt="Editing a video collage with music" width="400" height="866" loading="lazy"></div><div class="step-h"><div><h3>Save and share</h3><p>As a photo, or a video with music, in any Instagram size.</p></div></div></li>
 </ol>
 <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+<p class="how-link"><a class="text-link" href="how-to-make-a-collage-on-iphone/">Read the full step-by-step guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 </section>
 
 <section class="features" id="features" aria-labelledby="features-title">
@@ -411,13 +490,43 @@ footer{padding:52px 0 130px}
 </div>
 </div>
 <div class="main cards">
-<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h9"/></svg></span><h3>587 layouts</h3><p>Grids, slanted lines, hearts, circles and diamonds.</p></div>
-<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 7h6M9 11h6"/></svg></span><h3>140+ templates</h3><p>Birthdays, travel, love, pets, holidays and more.</p></div>
-<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Video collages with music</h3><p>Mix photos and clips, add a song, trim, save as video.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h9"/></svg></span><h3>587 layouts</h3><p>Grids, slanted lines, hearts, circles and diamonds.</p><a class="cl" href="#tools">Editing tools</a></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 7h6M9 11h6"/></svg></span><h3>140+ templates</h3><p>Birthdays, travel, love, pets, holidays and more.</p><a class="cl" href="collage-ideas/">Collage ideas</a></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Video collages with music</h3><p>Mix photos and clips, add a song, trim, save as video.</p><a class="cl" href="video-collage-maker/">Video collage guide</a></div>
 <div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></span><h3>Text &amp; stickers</h3><p>70+ fonts, 700+ stickers, and cut-outs from your photos.</p></div>
 <div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></span><h3>Film looks</h3><p>Golden, Soft, Cinema and 70s, plus filters.</p></div>
-<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><rect x="2" y="7" width="20" height="10" rx="2" opacity=".5"/></svg></span><h3>Every Instagram size</h3><p>Square, 4:5, Story 9:16, 3:4, 16:9 and carousels.</p></div>
+<div class="card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><rect x="2" y="7" width="20" height="10" rx="2" opacity=".5"/></svg></span><h3>Every Instagram size</h3><p>Square, 4:5, Story 9:16, 3:4, 16:9 and carousels.</p><a class="cl" href="instagram-collage/">Instagram size guide</a></div>
 </div>
+</div>
+</section>
+
+<section class="video" id="video" aria-labelledby="video-title">
+<div class="wrap vid">
+<div class="vid-copy center-m">
+<span class="kicker">Video collages</span>
+<h2 id="video-title">A video collage maker with music</h2>
+<p class="lead">Put videos side by side, mix them with photos and add a song. Every clip plays at the same time, and Collora saves it all as one video for Reels or Stories.</p>
+<a class="text-link" href="video-collage-maker/">How to make a video collage <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<dl class="specs">
+<div><dt>Clips</dt><dd>Up to 9 photos and videos in one collage. Trim each clip, change its speed or turn its sound down.</dd></div>
+<div><dt>Music</dt><dd>Add a song from your Files and choose where it starts. It can fade out at the end. <a href="video-collage-maker/#music">Music and length tips</a></dd></div>
+<div><dt>Length</dt><dd>Auto, match the music, or 5, 10, 15 or 30 seconds. Shorter clips loop or hold their last frame.</dd></div>
+<div><dt>Export</dt><dd>MP4 video up to 2560 px on the long edge. <a href="video-collage-maker/#export">Export quality explained</a></dd></div>
+</dl>
+</div>
+</section>
+
+<section class="sizes" id="sizes" aria-labelledby="sizes-title">
+<div class="wrap">
+<div class="center-m"><span class="kicker">Sizes</span><h2 id="sizes-title">The right size for every post</h2><p class="lead">Choose a ratio when you start, or change it any time with the Ratio tool.</p></div>
+<div class="sz-grid">
+<a class="sz" href="instagram-collage/#feed"><div class="sz-box" aria-hidden="true"><i style="aspect-ratio:4/5"></i></div><b>Feed post</b><span>4:5 · 1080 × 1350 px</span></a>
+<a class="sz" href="instagram-collage/#feed"><div class="sz-box" aria-hidden="true"><i style="aspect-ratio:1/1"></i></div><b>Square post</b><span>1:1 · 1080 × 1080 px</span></a>
+<a class="sz" href="instagram-collage/#stories"><div class="sz-box" aria-hidden="true"><i style="aspect-ratio:9/16"></i></div><b>Stories and Reels</b><span>9:16 · 1080 × 1920 px</span></a>
+<a class="sz" href="instagram-collage/#carousel"><div class="sz-box" aria-hidden="true"><i class="car"></i></div><b>Seamless carousel</b><span>2 or 3 posts that join up</span></a>
+</div>
+<p class="sz-more center-m">Collora also makes 3:4, 2:3, 4:3, 3:2 and 16:9 collages, and shares straight to Instagram Stories. <a href="instagram-collage/">See the full Instagram collage size guide</a>.</p>
 </div>
 </section>
 
@@ -435,20 +544,41 @@ footer{padding:52px 0 130px}
 </div>
 </div>
 <ul class="tpl-row" id="tpl-row" aria-label="Template examples">
-<li><img src="assets/template-desktop-recap.webp" alt="Desktop Recap, a year recap collage template" width="360" height="640" loading="lazy"><span>New Year</span></li>
-<li><img src="assets/template-party-bunting.webp" alt="Party Bunting, a birthday collage template" width="360" height="640" loading="lazy"><span>Birthday</span></li>
-<li><img src="assets/template-wander-notes.webp" alt="Wander Notes, a travel collage template" width="360" height="640" loading="lazy"><span>Travel</span></li>
-<li><img src="assets/template-love-column.webp" alt="Love Column, a love collage template" width="360" height="640" loading="lazy"><span>Love</span></li>
-<li><img src="assets/template-bauble-frames.webp" alt="Bauble Frames, a Christmas collage template" width="360" height="640" loading="lazy"><span>Christmas</span></li>
-<li><img src="assets/template-paw-love.webp" alt="Paw Love, a pet collage template" width="360" height="640" loading="lazy"><span>Pets</span></li>
-<li><img src="assets/template-our-vows.webp" alt="Our Vows, a wedding collage template" width="360" height="640" loading="lazy"><span>Wedding</span></li>
-<li><img src="assets/template-recipe-card.webp" alt="Recipe Card, a food collage template" width="360" height="640" loading="lazy"><span>Food</span></li>
-<li><img src="assets/template-velvet-scrapbook.webp" alt="Velvet Scrapbook, an aesthetic collage template" width="360" height="640" loading="lazy"><span>Aesthetic</span></li>
-<li><img src="assets/template-sea-notes.webp" alt="Sea Notes, a summer collage template" width="360" height="640" loading="lazy"><span>Summer</span></li>
-<li><img src="assets/template-captioned-dump.webp" alt="Captioned Dump, a photo dump collage template" width="360" height="640" loading="lazy"><span>Photo Dump</span></li>
-<li><img src="assets/template-photo-booth.webp" alt="Photo Booth, a friends collage template" width="360" height="640" loading="lazy"><span>Friends</span></li>
+<li><a href="collage-ideas/#year-recap"><img src="assets/template-desktop-recap.webp" alt="Desktop Recap, a year recap collage template" width="360" height="640" loading="lazy"><span>New Year</span></a></li>
+<li><a href="collage-ideas/#birthday"><img src="assets/template-party-bunting.webp" alt="Party Bunting, a birthday collage template" width="360" height="640" loading="lazy"><span>Birthday</span></a></li>
+<li><a href="collage-ideas/#travel"><img src="assets/template-wander-notes.webp" alt="Wander Notes, a travel collage template" width="360" height="640" loading="lazy"><span>Travel</span></a></li>
+<li><a href="collage-ideas/#love"><img src="assets/template-love-column.webp" alt="Love Column, a love collage template" width="360" height="640" loading="lazy"><span>Love</span></a></li>
+<li><a href="collage-ideas/#christmas"><img src="assets/template-bauble-frames.webp" alt="Bauble Frames, a Christmas collage template" width="360" height="640" loading="lazy"><span>Christmas</span></a></li>
+<li><a href="collage-ideas/#pets"><img src="assets/template-paw-love.webp" alt="Paw Love, a pet collage template" width="360" height="640" loading="lazy"><span>Pets</span></a></li>
+<li><a href="collage-ideas/#wedding"><img src="assets/template-our-vows.webp" alt="Our Vows, a wedding collage template" width="360" height="640" loading="lazy"><span>Wedding</span></a></li>
+<li><a href="collage-ideas/#food"><img src="assets/template-recipe-card.webp" alt="Recipe Card, a food collage template" width="360" height="640" loading="lazy"><span>Food</span></a></li>
+<li><a href="collage-ideas/#aesthetic"><img src="assets/template-velvet-scrapbook.webp" alt="Velvet Scrapbook, an aesthetic collage template" width="360" height="640" loading="lazy"><span>Aesthetic</span></a></li>
+<li><a href="collage-ideas/#summer"><img src="assets/template-sea-notes.webp" alt="Sea Notes, a summer collage template" width="360" height="640" loading="lazy"><span>Summer</span></a></li>
+<li><a href="collage-ideas/#photo-dump"><img src="assets/template-captioned-dump.webp" alt="Captioned Dump, a photo dump collage template" width="360" height="640" loading="lazy"><span>Photo Dump</span></a></li>
+<li><a href="collage-ideas/#friends"><img src="assets/template-photo-booth.webp" alt="Photo Booth, a friends collage template" width="360" height="640" loading="lazy"><span>Friends</span></a></li>
 </ul>
-<div class="foot-link"><a class="more" href="https://apps.apple.com/app/id6841653332">Get all 140+ templates in the app <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="foot-link"><a class="more" href="collage-ideas/">12 collage ideas to try <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="more" href="https://apps.apple.com/app/id6841653332">Get all 140+ templates in the app <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="tools" id="tools" aria-labelledby="tools-title">
+<div class="wrap tools-in">
+<div class="tools-head center-m"><span class="kicker">Editing tools</span><h2 id="tools-title">Make every collage yours</h2><p class="lead">The main tools sit in one bar under your collage. Tap a photo to edit just that photo.</p></div>
+<div class="tools-shots">
+<div class="shot"><img class="cv" src="assets/screen-07.webp" alt="Turning a photo of a dog into a sticker with a cut-out in Collora" width="400" height="866" loading="lazy"></div>
+<div class="shot"><img class="cv" src="assets/screen-08.webp" alt="Comparing film looks on a photo in Collora" width="400" height="866" loading="lazy"></div>
+</div>
+<ul class="tool-list">
+<li><b>Layout</b>Drag the lines between photos to resize them. Tap a photo, then swap it with another.</li>
+<li><b>Spacing</b>Set the space between photos, the outer margin, rounded corners, a shadow and a border.</li>
+<li><b>Background</b>Solid colors, paper and ink patterns, or a soft blur behind your photos.</li>
+<li><b>Text</b>70+ fonts with colors, effects and ready-made text styles.</li>
+<li><b>Stickers and cut-outs</b>700+ stickers. Cutout removes the background from any photo, then add a border, Polaroid, rounded or circle edge.</li>
+<li><b>Filters and film looks</b>Filters, Adjust and Straighten for each photo, plus Golden, Soft, Cinema, 70s and Matte looks.</li>
+<li><b>Animate</b>Bring text and stickers in with fade, rise, slide, pop, zoom, drop or wipe.</li>
+<li><b>Draw</b>Doodle, underline or sign straight on your collage.</li>
+</ul>
+<p class="tools-link"><a class="text-link" href="how-to-make-a-collage-on-iphone/#tips">Tips for better collages <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</div>
 </section>
 
 <section class="guides" id="guides" aria-labelledby="guides-title">
@@ -468,9 +598,13 @@ footer{padding:52px 0 130px}
 <div class="side center-m"><span class="kicker">FAQ</span><h2 id="faq-title">Questions</h2><p class="sub">Something else? Visit <a href="support/">Support</a>.</p></div>
 <div class="main qa">
 <details open><summary>Is Collora free?</summary><p>Collora is free to download. Saving and sharing collages needs Collora Pro: weekly, yearly, or a one-time lifetime purchase.</p></details>
-<details><summary>Can I make a video collage with music?</summary><p>Yes. Mix photos and video clips in one collage, add a song from your Files, trim your clips and choose the length, then save it as a video.</p></details>
+<details><summary>Can I make a video collage with music?</summary><p>Yes. Mix photos and video clips in one collage, add a song from your Files, trim your clips and choose the length, then save it as a video. <a href="video-collage-maker/">Video collage guide</a></p></details>
 <details><summary>How many photos can I put in one collage?</summary><p>Up to 9 photos or video clips per collage. Collora arranges them for you, and you can switch layouts at any time.</p></details>
-<details><summary>Which sizes can I make for Instagram?</summary><p>Square, 4:5 portrait, 9:16 for Stories and Reels, 3:4 and 16:9. Collora can also split a wide collage into a seamless Instagram carousel, and share straight to Instagram Stories.</p></details>
+<details><summary>Which sizes can I make for Instagram?</summary><p>Square, 4:5 portrait, 9:16 for Stories and Reels, 3:4 and 16:9. Collora can also split a wide collage into a seamless Instagram carousel, and share straight to Instagram Stories. <a href="instagram-collage/">Instagram collage sizes</a></p></details>
+<details><summary>How do I make a collage on iPhone?</summary><p>Open Collora, pick up to 9 photos and choose a layout. Add text, stickers or music, then save or share it. Our <a href="how-to-make-a-collage-on-iphone/">step-by-step guide</a> walks through every tool.</p></details>
+<details><summary>How do I put two videos side by side?</summary><p>Start a collage with two clips and pick a two-photo layout. Both videos play at the same time, and you can add one song over them. See the <a href="video-collage-maker/">video collage guide</a>.</p></details>
+<details><summary>Can I turn a photo into a sticker?</summary><p>Yes. Add a photo as a sticker and tap Cutout to remove its background. Then give it a border, a Polaroid frame, rounded corners or a circle shape.</p></details>
+<details><summary>Where can I find collage ideas?</summary><p>Browse the 140+ templates in the app, or read our <a href="collage-ideas/">12 photo collage ideas</a> for birthdays, travel, pets, weddings and more.</p></details>
 <details><summary>Does Collora work on iPad?</summary><p>Yes. Collora works on iPhone and iPad.</p></details>
 <details><summary>Are my photos uploaded anywhere?</summary><p>No. The photos and videos you use, and the collages you make, stay on your device. Collora has no accounts, no ads and no tracking. <a href="privacy/">Privacy policy</a></p></details>
 </div>
@@ -497,7 +631,7 @@ footer{padding:52px 0 130px}
 <footer>
 <div class="wrap foot">
 <div class="about"><a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="32" height="32">Collora</a><p>Photo and video collage maker for iPhone and iPad.</p></div>
-<nav class="wide" aria-labelledby="f1"><h2 id="f1">Collora</h2><a href="#how">How it works</a><a href="#features">Features</a><a href="#templates">Templates</a><a href="#faq">FAQ</a></nav>
+<nav class="wide" aria-labelledby="f1"><h2 id="f1">Collora</h2><a href="#how">How it works</a><a href="#features">Features</a><a href="#video">Video collages</a><a href="#sizes">Sizes</a><a href="#templates">Templates</a><a href="#tools">Editing tools</a><a href="#faq">FAQ</a></nav>
 <nav class="wide" aria-labelledby="f3"><h2 id="f3">Guides</h2><a href="how-to-make-a-collage-on-iphone/">How to make a collage</a><a href="video-collage-maker/">Video collage maker</a><a href="instagram-collage/">Instagram collage sizes</a><a href="collage-ideas/">Collage ideas</a></nav>
 <nav aria-labelledby="f2"><h2 id="f2">Help</h2><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="https://apps.apple.com/app/id6841653332">App Store</a></nav>
 <div class="copy">© 2026 Collora</div>
