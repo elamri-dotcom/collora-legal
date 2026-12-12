@@ -246,6 +246,11 @@ section{scroll-margin-top:20px}
 .g b{display:block;font-size:17px;letter-spacing:-0.02em;line-height:1.25}
 .g span{display:block;margin-top:4px;font-size:14px;color:var(--body);line-height:1.45}
 
+.from-blog{margin-top:16px;background:#fff;border-radius:22px;padding:20px 20px 8px}
+.from-blog h3{font-size:18px;margin-bottom:6px}
+.from-blog ul{list-style:none;margin:0;padding:0}
+.from-blog li a{display:flex;align-items:center;min-height:48px;padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;line-height:1.35}
+.from-blog li a:hover{color:var(--accent-ink)}
 /* ---------- FAQ ---------- */
 .faq{padding-top:72px}
 .faq .sub{margin:10px 0 0;font-size:15px;color:var(--body)}
@@ -375,6 +380,8 @@ footer{padding:52px 0 130px}
   .g img{width:110px;height:140px;border-radius:16px}
   .g b{font-size:19px}
   .g span{font-size:15px}
+  .from-blog{margin-top:20px;border-radius:26px;padding:26px 28px 12px}
+  .from-blog ul{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
   .faq{padding-top:120px}
   .qa{margin-top:36px}
   summary{font-size:17px;padding:22px 26px}
@@ -391,6 +398,34 @@ footer{padding:52px 0 130px}
   .foot .about{grid-column:1/-1}
   .foot nav{grid-column:span 4}
   .bar{display:none}
+}
+
+/* ================= Phones only (desktop and tablet untouched) ================= */
+@media (max-width:759px){
+  /* Features: one grouped list instead of six floating cards */
+  .cards{gap:0;background:#fff;border-radius:24px;padding:4px 0}
+  .card{background:none;border-radius:0;padding:14px 18px;position:relative}
+  .card+.card::before{content:"";position:absolute;top:0;left:76px;right:18px;height:1px;background:var(--line)}
+  .card .cl{min-height:32px;margin-top:2px}
+  .ic{width:40px;height:40px;border-radius:12px}
+  /* Editing tools: grouped list, two-line rows */
+  .tool-list{gap:0;background:#fff;border-radius:24px;padding:4px 0}
+  .tool-list li{background:none;border-radius:0;padding:14px 18px;position:relative}
+  .tool-list li+li::before{content:"";position:absolute;top:0;left:18px;right:18px;height:1px;background:var(--line)}
+  .tools-shots .shot{max-width:200px}
+  /* Occasions: a shorter picture so the words show sooner */
+  .occ-art{height:260px}
+  .occ-copy h3{font-size:22px}
+  /* How it works: slightly smaller phone shots */
+  .steps li{flex-basis:64%;max-width:240px}
+  /* Guides: tighter rows */
+  .g{grid-template-columns:72px 1fr;padding:10px 16px 10px 10px}
+  .g img{width:72px;height:96px}
+  /* Footer: site links in two columns, Guides and Help side by side */
+  .foot{gap:24px 20px}
+  .foot nav[aria-labelledby="f1"]{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+  .foot nav[aria-labelledby="f1"] h2{grid-column:1/-1}
+  .foot nav a{min-height:38px;line-height:1.3}
 }
 
 /* ================= Desktop ================= */
@@ -433,6 +468,8 @@ footer{padding:52px 0 130px}
   .qr-box{grid-column:2!important;grid-row:1 / span 4;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 18px 16px;border-radius:26px;background:#fff;box-shadow:0 10px 30px rgba(20,22,40,.1)}
   .qr-box svg{display:block;width:150px;height:150px}
   .qr-box p{margin:0;max-width:150px;font-size:13px;line-height:1.4;color:var(--body);text-align:center}
+  .from-blog{display:grid;grid-template-columns:220px 1fr auto;column-gap:32px;align-items:start}
+  .from-blog ul{grid-template-columns:1fr 1fr 1fr}
   .foot .about{grid-column:span 3}
   .foot nav{grid-column:span 2}
   .foot nav.wide{grid-column:span 3}
@@ -456,6 +493,7 @@ footer{padding:52px 0 130px}
 <a href="#features">Features</a>
 <a href="#templates">Templates</a>
 <a href="#guides">Guides</a>
+<a href="blog/">Blog</a>
 <a href="#faq">FAQ</a>
 </nav>
 <a class="btn btn-accent btn-get" href="https://apps.apple.com/app/id6841653332">Get the app</a>
@@ -469,6 +507,7 @@ footer{padding:52px 0 130px}
 <a href="#features">Features</a>
 <a href="#templates">Templates</a>
 <a href="#guides">Guides</a>
+<a href="blog/">Blog</a>
 <a href="#faq">FAQ</a>
 <a class="btn btn-accent btn-lg" href="https://apps.apple.com/app/id6841653332">Download on the App Store</a>
 </nav>
@@ -715,6 +754,7 @@ footer{padding:52px 0 130px}
 <a class="g" href="instagram-collage/"><img src="assets/template-captioned-dump.webp" alt="" width="360" height="640" loading="lazy"><div><b>Instagram collage sizes</b><span>Posts, Stories and seamless carousels.</span></div></a>
 <a class="g" href="collage-ideas/"><img src="assets/template-party-bunting.webp" alt="" width="360" height="640" loading="lazy"><div><b>12 photo collage ideas</b><span>Birthdays, travel, pets and more.</span></div></a>
 </div>
+<div class="from-blog"><h3>From the blog</h3><ul><li><a href="blog/two-photos-side-by-side-iphone/">How to put two photos side by side on iPhone</a></li><li><a href="blog/year-in-review-collage/">How to make a year in review collage for 2026</a></li><li><a href="blog/christmas-card-from-photos/">How to make a Christmas card from your photos</a></li><li><a href="blog/instagram-photo-dump/">How to make an Instagram photo dump that looks good</a></li><li><a href="blog/collage-layouts-guide/">Which collage layout should you use?</a></li><li><a href="blog/photo-collage-with-music/">How to make a photo collage with music</a></li></ul><a class="text-link" href="blog/">All blog posts <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div>
 </section>
 
@@ -758,7 +798,7 @@ footer{padding:52px 0 130px}
 <div class="wrap foot">
 <div class="about"><a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="32" height="32">Collora</a><p>Photo and video collage maker for iPhone and iPad.</p></div>
 <nav class="wide" aria-labelledby="f1"><h2 id="f1">Collora</h2><a href="#occasions">Occasions</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#video">Video collages</a><a href="#sizes">Sizes</a><a href="#templates">Templates</a><a href="#tools">Editing tools</a><a href="#faq">FAQ</a></nav>
-<nav class="wide" aria-labelledby="f3"><h2 id="f3">Guides</h2><a href="how-to-make-a-collage-on-iphone/">How to make a collage</a><a href="video-collage-maker/">Video collage maker</a><a href="instagram-collage/">Instagram collage sizes</a><a href="collage-ideas/">Collage ideas</a></nav>
+<nav class="wide" aria-labelledby="f3"><h2 id="f3">Guides</h2><a href="how-to-make-a-collage-on-iphone/">How to make a collage</a><a href="video-collage-maker/">Video collage maker</a><a href="instagram-collage/">Instagram collage sizes</a><a href="collage-ideas/">Collage ideas</a><a href="blog/">Blog</a></nav>
 <nav aria-labelledby="f2"><h2 id="f2">Help</h2><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="https://apps.apple.com/app/id6841653332">App Store</a></nav>
 <div class="copy">© 2026 Collora</div>
 </div>
